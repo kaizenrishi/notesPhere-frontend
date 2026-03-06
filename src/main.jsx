@@ -13,7 +13,7 @@ import ToastProvider from "./context/ToastProvider.jsx";
 import "react-toastify/dist/ReactToastify.css";
 
 createRoot(document.getElementById("root")).render(
-  <StrictMode>
+  //<StrictMode>
     <BrowserRouter>
       <ThemeProvider>
         <NotesProvider>
@@ -24,5 +24,5 @@ createRoot(document.getElementById("root")).render(
         </NotesProvider>
       </ThemeProvider>
     </BrowserRouter>
-  </StrictMode>,
+ // </StrictMode>,
 );
